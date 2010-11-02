@@ -10,7 +10,7 @@ configuration work. Rebar also provides dependency management, enabling
 application writers to easily re-use common libraries from a variety of
 locations (Git, Hg, etc).
 
-You can see a demonstration of converting an existing app to rebar [[http://vimeo.com/8311407|here]].
+You can see a demonstration of converting an existing app to rebar here: http://vimeo.com/8311407.
 
 * [[GettingStarted|Getting started]]
 * [[Commands|Rebar Commands]]
