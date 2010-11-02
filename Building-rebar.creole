@@ -1,0 +1,35 @@
+== Building ==
+
+=== Dependencies ===
+
+To build rebar you will need a working installation of [[http://www.erlang.org/download.html|Erlang R13B03]] (or later).
+
+Should you want to clone the [[http://github.com/basho.com/rebar/|Basho rebar repository]], you will also
+require [[http://git-scm.com//|Git]].
+
+=== Downloading ===
+
+Clone the git repository:
+{{{
+#!console
+
+$ git clone git://github.com/basho/rebar.git
+
+=== Building rebar ===
+
+{{{
+#!console
+
+$ cd rebar/
+$ ./bootstrap 
+Recompile: src/getopt
+...
+Recompile: src/rebar_utils
+==> rebar (compile)
+Congratulations! You now have a self-contained script called "rebar" in
+your current working directory. Place this script anywhere in your path
+and you can use rebar to build OTP-compliant apps.
+}}}
+
+As the console listing indicates, you now have a rebar [[http://www.erlang.org/doc/man/escript.html|escript]]
+which you can now copy to your project directory, and get **rebarized**!
