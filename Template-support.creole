@@ -2,8 +2,5 @@
  ==
 Yes - just drop them in .rebar/templates. To use them:
 {{{
-#!bash
-
-rebar create template=mytemplate
-
+$ rebar create template=mytemplate
 }}}
