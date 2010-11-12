@@ -1,7 +1,7 @@
 == Conventions ==
 
 Rebar expects projects to follow the OTP conventions as described in the
-[[http://www.erlang.org/doc/design_principles/applications.html|OTP Design Principles]]:
+[[OTP Design Principles|http://www.erlang.org/doc/design_principles/applications.html]]:
 
 * application directory with the following sub-directories
 ** {{{src}}}
@@ -12,5 +12,5 @@ Rebar expects projects to follow the OTP conventions as described in the
 
 In addition to the above, rebar presents the following conventions:
 
-* {{{test}}} directory containing Erlang [[http://www.erlang.org/doc/man/eunit.html|EUnit]] test source
-* {{{c_src}}} directory containing C source for building [[http://www.erlang.org/doc/reference_manual/ports.html|port drivers]]
+* {{{test}}} directory containing Erlang [[EUnit|http://www.erlang.org/doc/man/eunit.html]] test source
+* {{{c_src}}} directory containing C source for building [[port drivers|http://www.erlang.org/doc/reference_manual/ports.html]]
