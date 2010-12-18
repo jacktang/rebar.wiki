@@ -32,7 +32,7 @@ Less commonly used commands (in alphabetical order):
 |delete-deps   |Delete the downloaded source for dependencies specified in rebar.config|
 |generate      |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system |
 |get-deps      |Retrieve the source for dependencies specified in the rebar.config|
-|update-deps      |Update the retrieved source for dependencies specified in the rebar.config|
+|update-deps |Update the retrieved source for dependencies specified in the rebar.config|
 |xref          |Use the [[xref|http://www.erlang.org/doc/man/xref.html]] application to analyze dependencies |
 
 
