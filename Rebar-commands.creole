@@ -25,12 +25,14 @@ Less commonly used commands (in alphabetical order):
 |dialyze       |Perform static analysis on the project using [[Dialyzer|http://erlang.org/doc/man/dialyzer.html]]|
 |build-plt     |Build the Dialyzer PLT; see the [[Dialyzer documentation|http://erlang.org/doc/man/dialyzer.html]] for more details |
 |check-plt     |Check whether the Dialyzer PLT is up-to-date, rebuilding it if necessary |
+|check-deps |Check and display to fetched dependencies specified in rebar.config|
 |create        |Create a prototypical project (described by the supplied template) |
-|create-app    |Create a prototypical OTP application (described by the <<file priv/templates/simpleapp.template>> template) |
-|create-node   |Create a prototypical OTP embedded system (described by the <<file priv/templates/simplenode.reltool.config>> template) |
+|create-app    |Create a prototypical OTP application (described by the [[template|https://github.com/basho/rebar/raw/master/priv/templates/simplemod.template]]) |
+|create-node   |Create a prototypical OTP embedded system (described by the [[template|https://github.com/basho/rebar/raw/master/priv/templates/simplenode.reltool.config]]) |
 |delete-deps   |Delete the downloaded source for dependencies specified in rebar.config|
 |generate      |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system |
 |get-deps      |Retrieve the source for dependencies specified in the rebar.config|
+|update-deps      |Update the retrieved source for dependencies specified in the rebar.config|
 |xref          |Use the [[xref|http://www.erlang.org/doc/man/xref.html]] application to analyze dependencies |
 
 
