@@ -28,5 +28,5 @@ your current working directory. Place this script anywhere in your path
 and you can use rebar to build OTP-compliant apps.
 ```
 
-As the console listing indicates, you now have a rebar [[escript|http://www.erlang.org/doc/man/escript.html]]
-which you can now copy to your project directory, and get **rebarized**!
+As the console listing indicates, you now have a rebar
+[[escript|http://www.erlang.org/doc/man/escript.html]].  
