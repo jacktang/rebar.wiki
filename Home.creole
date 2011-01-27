@@ -15,6 +15,7 @@ You can see a demonstration of converting an existing app to rebar [[here|http:/
 * [[GettingStarted|Getting started]]
 * [[Commands|Rebar Commands]]
 * [[Building|Building Rebar]]
+* [[Upgrades|Upgrades]]
 * [[Conventions|Rebar and OTP Conventions]]
 * [[TemplateSupport|Template Support]]
 * [[ReleaseHandling|Release Handling]]
