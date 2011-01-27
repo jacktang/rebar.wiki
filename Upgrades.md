@@ -1,0 +1,40 @@
+Rebar makes building Erlang releases easy, one of the advantages of using OTP releases is that you now have the ability to perform hot-code upgrades. To do this you need to build a upgrade package that contains the build modules and instructions telling OTP how to upgrade your application. Currently those instructions need to be written by you in the form of appup files, eventually rebar will also generate those for you. Once you have your appup files the below instructions should apply similarly to your application. In the test/upgrade_project directory of the rebar repo you will find an example "dummy" application you can use as an example of how to run hot-code upgrades using rebar, just follow the below commands.
+
+#### Building version 0.1
+    rebar compile
+    rebar generate
+    mv rel/dummy rel/dummy_0.1
+    rebar clean
+    # start the release:
+    cd rel/dummy_0.1
+    bin/dummy console
+
+    erl> dummy_server:get_state().
+    erl> dummy_server:set_state(123).
+    erl> dummy_server:get_state().
+
+#### Building version 0.2
+
+    # Now, in another terminal we prepare an upgrade..
+
+    # change release version numbers from 0.1 to 0.2 in
+    $EDITOR apps/dummy/src/dummy.app.src
+    $EDITOR rel/reltool.config
+
+    rebar compile
+    rebar generate
+    rebar generate-upgrade previous_release=dummy_0.1
+    tar -zvtf rel/dummy_0.2.tar.gz
+
+
+#### Deploying with release_handler
+    mv rel/dummy_0.2.tar.gz rel/dummy_0.1/releases/
+
+    # Now use release_handler in the running erlang console for the deploy:
+
+    erl> release_handler:unpack_release("dummy_0.2").
+    erl> release_handler:install_release("0.2").
+    erl> release_handler:make_permanent("0.2").
+
+    erl> release_handler:which_releases().
+    erl> dummy_server:get_state().
