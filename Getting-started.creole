@@ -11,7 +11,7 @@ $ mkdir myapp; cd myapp
 Now, download the rebar binary into our application. Note: if you have rebar available on your shell PATH, that will work equally well.
 
 ```sh
-$ wget http://github.com/downloads/basho/rebar/rebar && chmod u+x rebar
+$ wget http://cloud.github.com/downloads/basho/rebar/rebar && chmod u+x rebar
 ```
 
 Now, we'll use Rebar's templating system to create the skeleton of our application:
