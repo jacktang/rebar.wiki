@@ -31,6 +31,7 @@ Less commonly used commands (in alphabetical order):
 |create-node   |Create a prototypical OTP embedded system (described by the [[template|https://github.com/basho/rebar/raw/master/priv/templates/simplenode.reltool.config]]) |
 |ct            |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites|
 |delete-deps   |Delete the downloaded source for dependencies specified in rebar.config|
+|escriptize    |Create stand alone escript executable using .beam-files in {{{ebin}}} directory|
 |generate      |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system |
 |generate-upgrade|Build an [[upgrade|Upgrades]] package|
 |get-deps      |Retrieve the source for dependencies specified in the rebar.config|
