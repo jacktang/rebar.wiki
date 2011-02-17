@@ -1,7 +1,8 @@
-Rebar makes building Erlang releases easy. 
-One of the advantages of using OTP releases is the ability to perform hot-code upgrades. 
+Rebar makes building Erlang releases easy. One of the advantages of using OTP releases is the ability to perform hot-code upgrades. 
 
-To do this you need to build a upgrade package that contains the built modules and instructions telling OTP how to upgrade your application. Those instructions come in the form of appup files and rebar can build them for you or at least a skeleton to get you started on a more complex appup. The below instructions should apply similarly to your application. In the test/upgrade_project directory of the rebar repo you will find an example "dummy" application you can use as an example of how to run hot-code upgrades using rebar, just follow the below commands.
+To do this you need to build a upgrade package that contains the built modules and instructions telling OTP how to upgrade your application. Those instructions come in the form of appup files and rebar can build them for you. The goal of the generate-appups command is to at the very least create a skeleton to get you started on a more complex appup in simple cases the appup it creates will be usable without any edits. If an appup file already exists a new one will not be created.
+
+In the test/upgrade_project directory of the rebar repo you will find an example "dummy" release you can use as an example of how to run hot-code upgrades using rebar. The below instructions should apply closely to your release.
 
 #### Building version 0.1
     rebar compile
