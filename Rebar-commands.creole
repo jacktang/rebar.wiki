@@ -2,11 +2,11 @@
 
 Rebar provides support for the most commonly encountered development
 activities, include:
-* compilation
-* unit testing and coverage analysis
-* static analysis (through [[Dialyzer|http://erlang.org/doc/man/dialyzer.html]] and [[xref|http://erlang.org/doc/man/xref.html]]).
-* documentation generation
-* dependency management
+* Compilation
+* Unit testing and coverage analysis
+* Static analysis (through [[Dialyzer|http://erlang.org/doc/man/dialyzer.html]] and [[xref|http://erlang.org/doc/man/xref.html]]).
+* Documentation generation
+* Dependency management
 
 In addition, it allows for OTP embedded system generation, taking advantage of the
 template processing afforded by rebar and the [[reltool|http://erlang.org/doc/man/reltool.html]] application.
