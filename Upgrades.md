@@ -46,4 +46,4 @@ In the test/upgrade_project directory of the rebar repo you will find an example
     erl> release_handler:which_releases().
     erl> dummy_server:get_state().
 
-**Caveats:** Currently, appup and upgrade generation do not work with zipped applications (.ez extension).
+**Caveats:** Currently (20110224), appup and upgrade generation do not work with zipped applications (.ez extension).
