@@ -47,5 +47,6 @@ In the test/upgrade_project directory of the rebar repo you will find an example
     erl> dummy_server:get_state().
 
 **Caveats:** 
+
 * Appup and upgrade generation do not work with zipped applications (.ez extension).
 * Downgrade instructions are not currently generated, only upgrade instructions.
