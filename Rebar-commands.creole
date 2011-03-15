@@ -81,4 +81,4 @@ listed, below.
 |generate      |{{{target_dir}}}      |Target directory |
 |generate      |{{{overlay_vars}}}    |Overlay variables file |
 |xref          |{{{xref_warnings}}}   |Enable xref warnings |
-|xref          |{{{xref_checks}}}     |The options supported by the {{{xref}}} module {{{analyze/3}}} functions, as described [[here|http://www.erlang.org/doc/man/cover.html#analyse-1]] |
+|xref          |{{{xref_checks}}}     |The options supported by the {{{xref}}} module {{{analyze/2}}} functions, as described [[here|http://www.erlang.org/doc/man/xref.html#analyze-2]] |
