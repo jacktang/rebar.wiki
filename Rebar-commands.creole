@@ -31,6 +31,7 @@ Less commonly used commands (in alphabetical order):
 |generate      |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system |
 |generate-upgrade|Build an [[upgrade|Upgrades]] package|
 |get-deps      |Retrieve the source for dependencies specified in the rebar.config|
+|list-deps     |List the details of the dependencies specified in the rebar.config|
 |update-deps |Update the retrieved source for dependencies specified in the rebar.config|
 |xref          |Use the [[xref|http://www.erlang.org/doc/man/xref.html]] application to analyze dependencies |
 
