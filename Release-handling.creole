@@ -65,7 +65,7 @@ This will produce the target system exemplar within the rel directory:
 {{{
 #!console
 
-$ ls -l rel/exemplar/
+host:~/myapp$ ls -l rel/exemplar/
 total 0
 drwxr-xr-x   3 iw  iw   102 13 Jan 13:52 bin
 drwxr-xr-x   8 iw  iw   272 13 Jan 13:52 erts-5.7.4
