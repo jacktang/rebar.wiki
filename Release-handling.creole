@@ -34,32 +34,16 @@ $ ../rebar create-node nodeid=exemplar
 
 $ ls -lR
 total 8
-drwxr-xr-x  5 iw  iw  170 13 Jan 13:33 overlay
+drwxr-xr-x  5 iw  iw  170 13 Jan 13:33 files
 -rw-r--r--  1 iw  iw  612 13 Jan 13:33 reltool.config
 
-./overlay:
-total 0
-drwxr-xr-x  3 iw  iw  102 13 Jan 13:33 bin
-drwxr-xr-x  3 iw  iw  102 13 Jan 13:33 erts-vsn
-drwxr-xr-x  4 iw  iw  136 13 Jan 13:33 etc
+./files:
+-rw-r--r--  1 iw  iw   334 Jun 22 16:05 app.config
+-rwxr--r--  1 iw  iw  1120 Jun 22 16:05 erl
+-rwxr--r--  1 iw  iw  4370 Jun 22 16:05 exemplar
+-rwxr--r--  1 iw  iw  4819 Jun 22 16:05 nodetool
+-rw-r--r--  1 iw  iw   423 Jun 22 16:05 vm.args
 
-./overlay/bin:
-total 8
--rw-r--r--  1 iw  iw  3368 13 Jan 13:33 exemplar
-
-./overlay/erts-vsn:
-total 0
-drwxr-xr-x  4 iw  iw  136 13 Jan 13:33 bin
-
-./overlay/erts-vsn/bin:
-total 16
--rw-r--r--  1 iw  iw  1118 13 Jan 13:33 erl
--rw-r--r--  1 iw  iw  2940 13 Jan 13:33 nodetool
-
-./overlay/etc:
-total 16
--rw-r--r--  1 iw  iw  334 13 Jan 13:33 app.config
--rw-r--r--  1 iw  iw  423 13 Jan 13:33 vm.args
 }}}
 
 
