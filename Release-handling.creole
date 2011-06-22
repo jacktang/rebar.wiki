@@ -10,7 +10,7 @@ management tool introduced in the Erlang R13B distribution).
 Create the application:
 
 {{{
-$ ./rebar create-app appid=exemplar
+host:~/myapp$ ./rebar create-app appid=exemplar
 }}}
 
 Notice: The commands 'create-app' and 'create-node' can be seen
@@ -23,16 +23,16 @@ And to create the node:
 Manually create the rel directory:
 
 {{{
-$ mkdir rel
-$ cd rel
+host:~/myapp$ mkdir rel
+host:~/myapp$ cd rel
 }}}
 
 create the node:
 
 {{{
-$ ../rebar create-node nodeid=exemplar
+host:~/myapp/rel$ ../rebar create-node nodeid=exemplar
 
-$ ls -lR
+host:~/myapp/rel$ ls -lR
 total 8
 drwxr-xr-x  5 iw  iw  170 13 Jan 13:33 files
 -rw-r--r--  1 iw  iw  612 13 Jan 13:33 reltool.config
@@ -49,14 +49,14 @@ drwxr-xr-x  5 iw  iw  170 13 Jan 13:33 files
 
 To produce a release:
 
-Add the following to rebar.config:
+Add the following to myapp/rebar.config:
 
 {{{ {sub_dirs, ["rel"]}. }}}
 
 and perform:
 
 {{{
-$ ./rebar generate
+host:~/myapp$ ./rebar generate
 ==> rel (generate)
 }}}
 
