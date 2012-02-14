@@ -36,7 +36,7 @@ corresponding to the Erlang source files in the source directory. In addition,
 note the presence of ebin/myapp.app -- Rebar has dynamically generated a proper
 OTP application specification using the template in src/myapp.app.src.
 
-To cleanup the directory after compiling simple do:
+To cleanup the directory after compiling simply do:
 
 ```sh
 $ ./rebar clean
