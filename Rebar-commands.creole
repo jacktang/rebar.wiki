@@ -27,7 +27,7 @@ Less commonly used commands (in alphabetical order):
 |create-node      |Create a prototypical OTP embedded system (described by the [[template|https://github.com/basho/rebar/raw/master/priv/templates/simplenode.reltool.config]])
 |ct               |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites
 |delete-deps      |Delete the downloaded source for dependencies specified in rebar.config
-|escriptize       |Create stand alone escript executable using .beam-files in {{{ebin}}} directory
+|escriptize       |Create stand-alone [[escript|http://www.erlang.org/doc/man/escript.html]] executable using .beam-files in {{{ebin}}} directory
 |generate         |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system
 |generate-upgrade |Build an [[upgrade|Upgrades]] package
 |get-deps         |Retrieve the source for dependencies specified in the rebar.config
@@ -66,6 +66,11 @@ listed, below.
 |compile     |{{{erlydtl_opts}}}       |See [[ErlyDTL|https://github.com/evanmiller/erlydtl]] for details on the supported options
 |clean       |{{{clean_files}}}        |List of files to delete; this is in addition to the files deleted by the {{{clean}}} command for a specific module
 |doc         |{{{edoc_opts}}}          |The options supported by the {{{edoc}}} module, as described [[here|http://www.erlang.org/doc/man/edoc.html]]
+|escriptize  |{{{escript_name}}}       |The output filename for the escript (may include directories)
+|escriptize  |{{{escript_incl_apps}}}  |A list of other applications to include in the escript archive
+|escriptize  |{{{escript_shebang}}}    |The shebang line to prepend to the escript file (defaults to {{{"#!/usr/bin/env escript\n"}}})
+|escriptize  |{{{escript_comment}}}    |A comment to add at the top of the escript file (defaults to {{{"%%\n"}}})
+|escriptize  |{{{escript_emu_args}}}   |Arguments to pass to the Erlang emulator when running the escript, as described [[here|http://www.erlang.org/doc/man/escript.html]] (defaults to {{{"%%!\n"}}})
 |eunit       |{{{eunit_opts}}}         |The options supported by the {{{eunit}}} module, as described [[here|http://www.erlang.org/doc/man/eunit.html]]
 |eunit       |{{{cover_enabled}}}      |Enable coverage analysis of Erlang programs
 |eunit       |{{{eunit_compile_opts}}} |Same options as {{{erl_opts}}} to be used for eunit specific compile settings in addition to {{{erl_opts}}}
