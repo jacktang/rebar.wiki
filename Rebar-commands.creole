@@ -74,7 +74,6 @@ listed, below.
 |eunit       |{{{eunit_opts}}}         |The options supported by the {{{eunit}}} module, as described [[here|http://www.erlang.org/doc/man/eunit.html]]
 |eunit       |{{{cover_enabled}}}      |Enable coverage analysis of Erlang programs
 |eunit       |{{{eunit_compile_opts}}} |Same options as {{{erl_opts}}} to be used for eunit specific compile settings in addition to {{{erl_opts}}}
-|get-deps, delete-deps |{{{base_dir}}} |Specify alternative base directory for {{{deps_dir}}}
 |get-deps, delete-deps |{{{deps_dir}}} |Specify alternative directory for storing deps
 |get-deps, delete-deps |{{{deps}}}     |List of dependencies
 |generate    |{{{target_dir}}}         |Target directory
