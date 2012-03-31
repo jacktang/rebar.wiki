@@ -1,14 +1,14 @@
 === Deprecated rebar.config options
 
-|=deprecated  |=in favor of
-|port_envs    |port_env
-|port_sources |port_specs
-|so_name      |port_specs
-|so_specs     |port_specs
+|=deprecated  |=in favor of |=status
+|port_envs    |port_env     |soon to be removed
+|port_sources |port_specs   |soon to be removed
+|so_name      |port_specs   |soon to be removed
+|so_specs     |port_specs   |soon to be removed
 
 === Deprecated command line options
 
-|=deprecated |=in favor of
-|app=        |apps=
-|skip_app=   |skip_apps=
-|suite=      |suites=
+|=deprecated |=in favor of |=status
+|app=        |apps=        |soon to be removed
+|skip_app=   |skip_apps=   |soon to be removed
+|suite=      |suites=      |soon to be removed
