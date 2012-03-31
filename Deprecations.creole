@@ -1,0 +1,14 @@
+=== Deprecated rebar.config options
+
+|=deprecated  |=in favor of
+|port_envs    |port_env
+|port_sources |port_specs
+|so_name      |port_specs
+|so_specs     |port_specs
+
+=== Deprecated command line options
+
+|=deprecated |=in favor of
+|app=        |apps=
+|skip_app=   |skip_apps=
+|suite=      |suites=
