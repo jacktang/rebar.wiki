@@ -9,8 +9,19 @@ management tool introduced in the Erlang R13B distribution).
 
 Create the application:
 
+If you have R15B01 or newer:
+
 {{{
 host:~/myapp$ ./rebar create-app appid=exemplar
+}}}
+
+else (R15B or older):
+
+{{{
+host:~/myapp$ mkdir -p apps/exemplar
+host:~/myapp$ cd apps/examplar
+host:~/myapp$ ./rebar create-app appid=exemplar
+host:~/myapp$ cd ../..
 }}}
 
 Notice: The commands 'create-app' and 'create-node' can be seen
@@ -46,10 +57,35 @@ drwxr-xr-x  5 iw  iw  170 13 Jan 13:33 files
 
 }}}
 
+Next edit reltool.config to tell reltool where it can find the app 'exemplar':
+
+If you have R15B01 or newer change
+{{{
+{app, {examplar, [{incl_cond, include}]}
+}}}
+to
+{{{
+{app, {examplar, [{incl_cond, include}, {lib_dir, ".."}]}
+}}}
+
+or else (R15B or older) change
+{{{
+{sys, [
+       {lib_dirs, []},
+}}}
+to
+{{{
+{sys, [
+       {lib_dirs, ["../apps"]},
+}}}
 
 To produce a release:
 
-Add the following to myapp/rebar.config:
+{{{
+host:~/myapp$ cd ..
+}}}
+
+Add the following to rebar.config:
 
 {{{ {sub_dirs, ["rel"]}. }}}
 
@@ -63,8 +99,6 @@ host:~/myapp$ ./rebar generate
 This will produce the target system exemplar within the rel directory:
 
 {{{
-#!console
-
 host:~/myapp$ ls -l rel/exemplar/
 total 0
 drwxr-xr-x   3 iw  iw   102 13 Jan 13:52 bin
