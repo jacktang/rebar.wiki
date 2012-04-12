@@ -93,12 +93,14 @@ If you're using R15B01 or newer
 
 or else (R15B or older)
 
-{{{ {sub_dirs, ["rel", "apps/exemplar"]}. }}}
+{{{ {sub_dirs, ["apps/exemplar", "rel"]}. }}}
 
 and perform:
 
 {{{
-host:~/myapp$ ./rebar generate
+host:~/myapp$ ./rebar compile generate
+==> exemplar (compile)
+...
 ==> rel (generate)
 }}}
 
