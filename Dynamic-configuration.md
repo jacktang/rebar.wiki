@@ -3,7 +3,9 @@ make use of dynamic configuration
 based on [file:script/2](http://www.erlang.org/doc/man/file.html#script-2).
 
 If ``rebar.config.script`` or ``reltool.config.script`` exist, the script file  
-will be evaluated and the result used as configuration.
+will be evaluated and the result used as configuration. It also works for custom  
+``rebar.config`` files. That means ``rebar -C special_config`` will check for  
+existence of ``special_config.script``.
 
 For convenience two bindings (variables) are available in a script during evaluation:
 
