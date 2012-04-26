@@ -12,7 +12,7 @@ Create the application:
 If you're using R15B01 or newer
 
 {{{
-host:~/myapp$ ./rebar create-app appid=exemplar
+host:~/myapp$ rebar create-app appid=exemplar
 }}}
 
 else (R15B or older)
@@ -20,7 +20,7 @@ else (R15B or older)
 {{{
 host:~/myapp$ mkdir -p apps/exemplar
 host:~/myapp$ cd apps/examplar
-host:~/myapp$ ./rebar create-app appid=exemplar
+host:~/myapp$ rebar create-app appid=exemplar
 host:~/myapp$ cd ../..
 }}}
 
@@ -41,7 +41,7 @@ host:~/myapp$ cd rel
 create the node:
 
 {{{
-host:~/myapp/rel$ ../rebar create-node nodeid=exemplar
+host:~/myapp/rel$ rebar create-node nodeid=exemplar
 
 host:~/myapp/rel$ ls -lR
 total 8
@@ -98,7 +98,7 @@ or else (R15B or older)
 and perform:
 
 {{{
-host:~/myapp$ ./rebar compile generate
+host:~/myapp$ rebar compile generate
 ==> exemplar (compile)
 ...
 ==> rel (generate)
