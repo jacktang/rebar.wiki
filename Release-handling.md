@@ -59,7 +59,7 @@ If you're using R15B01 or newer change
 
 to
 
-    {app, {examplar, [{incl_cond, include}, {lib_dir, ".."}]}
+    {app, examplar, [{incl_cond, include}, {lib_dir, ".."}]}
 
 
 or else (R15B or older) change
