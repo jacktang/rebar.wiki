@@ -9,6 +9,6 @@
 === Deprecated command line options
 
 |=deprecated |=in favor of |=status
-|app=        |apps=        |soon to be removed
-|skip_app=   |skip_apps=   |soon to be removed
-|suite=      |suites=      |soon to be removed
+|app=        |apps=        |removed, use apps=
+|skip_app=   |skip_apps=   |removed, use skip_apps=
+|suite=      |suites=      |removed, use suites=
