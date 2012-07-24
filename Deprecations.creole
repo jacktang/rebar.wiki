@@ -1,10 +1,10 @@
 === Deprecated rebar.config options
 
 |=deprecated  |=in favor of |=status
-|port_envs    |port_env     |soon to be removed
-|port_sources |port_specs   |soon to be removed
-|so_name      |port_specs   |soon to be removed
-|so_specs     |port_specs   |soon to be removed
+|port_envs    |port_env     |removed, use port_env
+|port_sources |port_specs   |removed, use port_specs
+|so_name      |port_specs   |removed, use port_specs
+|so_specs     |port_specs   |removed, use port_specs
 
 === Deprecated command line options
 
