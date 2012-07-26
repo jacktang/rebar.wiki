@@ -1,10 +1,12 @@
 === Deprecated rebar.config options
 
-|=deprecated  |=in favor of |=status
-|port_envs    |port_env     |removed, use port_env
-|port_sources |port_specs   |removed, use port_specs
-|so_name      |port_specs   |removed, use port_specs
-|so_specs     |port_specs   |removed, use port_specs
+|=deprecated        |=in favor of      |=status
+|port_envs          |port_env          |removed, use port_env
+|port_sources       |port_specs        |removed, use port_specs
+|so_name            |port_specs        |removed, use port_specs
+|so_specs           |port_specs        |removed, use port_specs
+|eunit_compile_opts |test_compile_opts |removed, use test_compile_opts
+|eunit_first_files  |test_first_files  |removed, use test_first_files
 
 === Deprecated command line options
 
