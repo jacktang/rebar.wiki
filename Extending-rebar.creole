@@ -18,7 +18,7 @@ to be performed within any directory of the project.
 The association is made in the {{{any_dir_modules}}} configuration parameter of the {{{rebar.app}}}
 resource file. For example, to have the {{{rebar_exemplar}}} module be considered for performing for all project directories, you would add the following to {{{rebar.app}}}:
 
-{{{
+```erlang
 {application, rebar,
  [{description, "Rebar: Erlang Build Tool"},
   %% ...
@@ -34,7 +34,7 @@ resource file. For example, to have the {{{rebar_exemplar}}} module be considere
 		 %% ...
         ]}
 ]}.
-}}}
+```
 
 ==== Module context ====
 
@@ -48,7 +48,7 @@ use of {{{app_dir}}} and {{{rel_dir}}} within the {{{modules}}} configuration pa
 
 Changing {{{rebar.app}}}:
 
-{{{
+```erlang
 {application, rebar,
  [{description, "Rebar: Erlang Build Tool"},
   {vsn, "2"},
@@ -78,11 +78,11 @@ Changing {{{rebar.app}}}:
                    ]}
         ]}
 ]}.
-}}}
+```
 
 Introducing the {{{rebar_edoc}}} module:
 
-{{{
+```erlang
 -module(rebar_edoc).
 
 -export([doc/2, clean/2]).
@@ -105,4 +105,4 @@ clean(Config, _File) ->
     EDocOpts = rebar_config:get(Config, edoc_opts, []),
     DocDir = proplists:get_value(dir, EDocOpts, "doc"),
     rebar_file_utils:rm_rf(DocDir).
-}}}
+```
