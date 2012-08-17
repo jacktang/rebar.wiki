@@ -1,5 +1,3 @@
-== Extending rebar ==
-
 In its standard release, rebar provides for most Erlang development needs.
 Should you encounter a need to extend rebar's capabilities, then its
 implementation allows easy inclusion of further functionality.
