@@ -59,10 +59,10 @@ Options for the various commands are given in the {{{rebar.config}}} configurati
 listed, below.
 
 |=Command    |=Options                 |= Description
-|compile     |{{{erl_first_files}}}    |The list of erlang source files that should be compiled ahead of any other (for example, **behavior** modules)
+|compile     |{{{erl_first_files}}}    |The list of Erlang source files that should be compiled ahead of any other (for example, **behavior** modules)
 |compile     |{{{erl_opts}}}           |The options supported by the {{{compile}}} module, as described [[here|http://www.erlang.org/doc/man/compile.html]]
 |compile     |{{{mib_first_files}}}    |The list of mib files that should be compiled ahead of any other (for example, RFC mibs which are referenced in a mib file's IMPORTS section)
-|compile     |{{{src_dirs}}}           |List of additional directories (beyond the {{{src}}} directory) containing Erlang source files
+|compile     |{{{src_dirs}}}           |List of directories containing Erlang source files
 |compile     |{{{erlydtl_opts}}}       |See [[ErlyDTL|https://github.com/evanmiller/erlydtl]] for details on the supported options
 |clean       |{{{clean_files}}}        |List of files to delete; this is in addition to the files deleted by the {{{clean}}} command for a specific module
 |doc         |{{{edoc_opts}}}          |The options supported by the {{{edoc}}} module, as described [[here|http://www.erlang.org/doc/man/edoc.html]]
@@ -74,9 +74,11 @@ listed, below.
 |eunit       |{{{eunit_opts}}}         |The options supported by the {{{eunit}}} module, as described [[here|http://www.erlang.org/doc/man/eunit.html]]
 |eunit       |{{{cover_enabled}}}      |Enable coverage analysis of Erlang programs
 |eunit       |{{{eunit_compile_opts}}} |Same options as {{{erl_opts}}} to be used for eunit specific compile settings in addition to {{{erl_opts}}}
+|eunit       |{{{eunit_first_files}}}    |The list of EUnit Erlang source files that should be compiled ahead of any other (for example, **behavior** modules)
 |get-deps, delete-deps |{{{deps_dir}}} |Specify alternative directory for storing deps
 |get-deps, delete-deps |{{{deps}}}     |List of dependencies
 |generate    |{{{target_dir}}}         |Target directory
 |generate    |{{{overlay_vars}}}       |Overlay variables file
 |xref        |{{{xref_warnings}}}      |Enable xref warnings
 |xref        |{{{xref_checks}}}        |The options supported by the {{{xref}}} module {{{analyze/2}}} functions, as described [[here|http://www.erlang.org/doc/man/xref.html#analyze-2]]
+|xref        |{{{xref_queries}}}       |Custom xref queries (xref manual has details) specified as {{{{xref_queries, [{query_string(), expected_query_result()},...]}}}}
