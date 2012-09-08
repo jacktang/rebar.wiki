@@ -1,9 +1,10 @@
-In addition to ``rebar.config`` and ``reltool.config``, you can
+With the ``rebar.config``, ``reltool.config`` and the ``*.app.src``, you can
 make use of dynamic configuration  
 based on [file:script/2](http://www.erlang.org/doc/man/file.html#script-2).
 
-If ``rebar.config.script`` or ``reltool.config.script`` exist, the script file  
-will be evaluated and the result used as configuration. It also works for custom  
+If a ``<name>.script`` exists in the same directory as the original file (in the case of 
+``rebar.config`` that would be ``rebar.config.script``, the script file  
+will be evaluated and the result used as configuration. This also works for custom  
 ``rebar.config`` files. That means ``rebar -C special_config`` will check for  
 existence of ``special_config.script``.
 
@@ -13,6 +14,9 @@ For convenience two bindings (variables) are available in a script during evalua
 without the ``.script`` extension. Otherwise, ``[]``.
 
 2. ``SCRIPT`` - filename of the script being evaluated
+
+In all cases, the data returned by the script. That is the last thing evaluated in the 
+file must be data in the same format as the original non-script file. For example, if I have ``rebar.config.script`` that script must return Rebar formated configuration data, if it is an <app-name>.app.src.script it must return data in the Application Metadata Format.
 
 ### Simple Example
 
