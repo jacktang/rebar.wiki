@@ -9,9 +9,9 @@ contains a list of dependency definitions.
 
 A dependency is defined by a triple `{App, VsnRegex, Source}` where:
 
-* 'App' is an atom with the **OTP application name**, either an atom or a string
-* 'VsnRegex' is a string that must match the **OTP application version** string
-* 'Source' defines the **engine** used to fetch the dependency along with an engine specific **location**:
+* 'App' specifies the **OTP application name**, either an atom or a string
+* 'VsnRegex' a string containing a regular expression that must match the **OTP application version** string
+* 'Source' specifies the **engine** used to fetch the dependency along with an engine specific **location**:
     * `{hg, Url, Rev}` Fetch from mercury repository
     * `{git, Url}` Fetch from git repository
     * `{git, Url, {branch, Branch}}` Fetch from git repository
