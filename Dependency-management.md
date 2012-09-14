@@ -1,16 +1,17 @@
 Rebar can  *fetch* and *build* projects from external sources.
 
-It is assumed that these dependencies are available in source form and adhere to rebar conventions, i.e. are rebar source projects.
+It is assumed that these dependencies are available in source form and adhere to rebar conventions,  
+i.e. are rebar source projects.
 
 # Defining dependencies
 
-Dependencies are defined in `rebar.config` by the tuple `{deps, [Dependency1, Dependency2, ...]}` which 
+Dependencies are defined in `rebar.config` by the tuple `{deps, [Dependency1, Dependency2, ...]}` which   
 contains a list of dependency definitions.
 
 A dependency is defined by a triple `{App, VsnRegex, Source}` where:
 
 * 'App' specifies the **OTP application name**, either an atom or a string
-* 'VsnRegex' a string containing a regular expression that must match the **OTP application version** string
+* 'VsnRegex' is a string containing a regular expression that must match the **OTP application version** string
 * 'Source' specifies the **engine** used to fetch the dependency along with an engine specific **location**:
     * `{hg, Url, Rev}` Fetch from mercury repository
     * `{git, Url}` Fetch from git repository
