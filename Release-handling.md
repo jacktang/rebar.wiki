@@ -110,3 +110,20 @@ drwxr-xr-x  33 iw  iw  1122 13 Jan 13:52 lib
 drwxr-xr-x   3 iw  iw   102 13 Jan 13:52 log
 drwxr-xr-x   4 iw  iw   136 13 Jan 13:52 releases
 ```
+
+Execute the following command to start and stop the application:
+```sh
+host:~/exemplar/rel$ ./exemplar/bin/exemplar start
+host:~/exemplar/rel$ ./exemplar/bin/exemplar attach
+Attaching to /tmp//home/*/exemplar/rel/exemplar/erlang.pipe.1 (^D to exit)
+
+
+(exemplar@127.0.0.1)1> application:which_applications().
+[{exemplar,[],"1"},
+ {sasl,"SASL  CXC 138 11","2.2.1"},
+ {stdlib,"ERTS  CXC 138 10","1.18.1"},
+ {kernel,"ERTS  CXC 138 10","2.15.1"}]
+(exemplar@127.0.0.1)2> **^D**[Quit]
+host:~/exemplar/rel$ ./exemplar/bin/exemplar stop
+ok
+```
