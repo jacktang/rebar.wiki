@@ -15,7 +15,7 @@ The most common commands are:
 |=Command |=Description
 |compile  |Compile all the available source in the project.
 |eunit    |Perform unit testing using the [[EUnit|http://www.erlang.org/doc/apps/eunit/index.html]] application
-|doc      |Generate documention using the [[EDoc|http://www.erlang.org/doc/apps/edoc/index.html]] application
+|doc      |Generate documentation using the [[EDoc|http://www.erlang.org/doc/apps/edoc/index.html]] application
 |clean    |Remove any generated artifacts from compilation, unit testing, etc.
 
 Less commonly used commands (in alphabetical order):
