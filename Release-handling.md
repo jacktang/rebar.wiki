@@ -75,8 +75,8 @@ to
    {lib_dirs, ["../apps"]},
 ```
 
-By default reltool will include all modules of included applications. This can be controlled
-by setting the sys-level option `mod_cond` to `derived`:
+By default reltool will include all modules of included applications. You can trim the release
+a lot more by setting the sys-level option `mod_cond` to `derived`:
 
 ```erlang
 {sys, [
