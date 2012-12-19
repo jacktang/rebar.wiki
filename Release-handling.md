@@ -85,7 +85,7 @@ a lot more by setting the sys-level option `mod_cond` to `derived`:
 
 To produce a release:
 ```sh
-~/exemplar $ cd ..
+~/exemplar/rel $ cd ..
 ```
 
 Add the following to rebar.config (create rebar.config if missing):
@@ -109,7 +109,8 @@ and perform:
 This will produce the target system exemplar within the rel directory:
 
 ```sh
-~/exemplar $ ls -l rel/exemplar/
+~/exemplar $ cd rel
+~/exemplar/rel $ ls -l exemplar/
 total 0
 drwxr-xr-x   3 iw  iw   102 13 Jan 13:52 bin
 drwxr-xr-x   8 iw  iw   272 13 Jan 13:52 erts-5.7.4
@@ -122,8 +123,8 @@ drwxr-xr-x   4 iw  iw   136 13 Jan 13:52 releases
 
 Execute the following commands to start and stop the application:
 ```sh
-~/exemplar/rel$ ./exemplar/bin/exemplar start
-~/exemplar/rel$ ./exemplar/bin/exemplar attach
+~/exemplar/rel $ ./exemplar/bin/exemplar start
+~/exemplar/rel $ ./exemplar/bin/exemplar attach
 Attaching to /tmp//home/*/exemplar/rel/exemplar/erlang.pipe.1 (^D to exit)
 
 
