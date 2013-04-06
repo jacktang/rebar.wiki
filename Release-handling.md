@@ -10,6 +10,7 @@ management tool introduced in the Erlang R13B distribution).
 Create the application:
 ```sh
 ~ $ mkdir exemplar
+~ $ cd exemplar
 ```
 If you're using R15B01 or newer
 ```sh
