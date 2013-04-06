@@ -100,7 +100,7 @@ or else (R15B or older)
 {sub_dirs, ["apps/exemplar", "rel"]}.
 ```
 
-and perform:
+Now perform:
 ```sh
 ~/exemplar $ rebar compile generate
 ==> exemplar (compile)
