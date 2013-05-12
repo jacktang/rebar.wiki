@@ -130,3 +130,8 @@ Attaching to /tmp//home/*/exemplar/rel/exemplar/erlang.pipe.1 (^D to exit)
 ~/exemplar/rel$ ./exemplar/bin/exemplar stop
 ok
 ```
+## Troubleshooting
+
+### ERROR: Unable to generate spec: read file info .../rebar.config failed
+
+You may be encountering an [issue with R15B01](https://github.com/basho/rebar/issues/213) -- upgrade to R15B02 or later, or work around it by running rebar from a subdirectory (like `rel/`).
