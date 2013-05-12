@@ -20,8 +20,8 @@ else (R15B or older)
 ```sh
 ~/exemplar $ mkdir -p apps/exemplar
 ~/exemplar $ cd apps/exemplar
-~/exemplar $ rebar create-app appid=exemplar
-~/exemplar $ cd ../..
+~/exemplar/apps/exemplar $ rebar create-app appid=exemplar
+~/exemplar/apps/exemplar $ cd ../..
 ```
 Notice: The commands 'create-app' and 'create-node' can be seen
 in `rebar_templater.erl`. Also, the variables that may be supplied to
@@ -58,7 +58,7 @@ Next edit reltool.config to tell reltool where it can find the app 'exemplar':
 
 If you're using R15B01 or newer change
 ```erlang
-{app, {exemplar, [{mod_cond, app}, {incl_cond, include}]}
+{app, exemplar, [{mod_cond, app}, {incl_cond, include}]}
 ```
 to
 ```erlang
