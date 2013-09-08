@@ -28,7 +28,7 @@ The result of this command will be a single sub-directory, "src" which contains 
 We can now compile this application with rebar:
 
 ```sh
-$ rebar compile
+$ ./rebar compile
 ```
 
 A new directory, "ebin/" will now exist and in it you will find the .beam files
@@ -39,7 +39,7 @@ OTP application specification using the template in src/myapp.app.src.
 To cleanup the directory after compiling simply do:
 
 ```sh
-$ rebar clean
+$ ./rebar clean
 ```
 
 === Testing ===
