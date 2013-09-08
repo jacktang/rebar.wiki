@@ -17,7 +17,7 @@ $ wget https://raw.github.com/wiki/rebar/rebar/rebar && chmod u+x rebar
 Now, we'll use Rebar's templating system to create the skeleton of our application:
 
 ```sh
-$ rebar create-app appid=myapp
+$ ./rebar create-app appid=myapp
 ```
 
 The result of this command will be a single sub-directory, "src" which contains three files:
