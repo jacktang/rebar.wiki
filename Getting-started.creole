@@ -69,7 +69,7 @@ simple_test() ->
 By wrapping the test code with that ifdef directive, we can be sure our test code won't be shipped as part of the compiled code in ebin. Let's run the unit test now:
 
 ```sh
-$ rebar compile eunit
+$ ./rebar compile eunit
 ```
 
 You should see output something like:
