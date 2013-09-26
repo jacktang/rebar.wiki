@@ -8,16 +8,17 @@ The best way to get going with Rebar is to use it to construct and build a simpl
 $ mkdir myapp; cd myapp
 ```
 
-Now, download the rebar binary into our application. Note: if you have rebar available on your shell PATH, that will work equally well.
+Now, download the rebar binary and make it available somewhere on your shell PATH.
 
 ```sh
 $ wget https://raw.github.com/wiki/rebar/rebar/rebar && chmod u+x rebar
+$ mv rebar <some-dir-on-PATH>
 ```
 
 Now, we'll use Rebar's templating system to create the skeleton of our application:
 
 ```sh
-$ ./rebar create-app appid=myapp
+$ rebar create-app appid=myapp
 ```
 
 The result of this command will be a single sub-directory, "src" which contains three files:
@@ -28,7 +29,7 @@ The result of this command will be a single sub-directory, "src" which contains 
 We can now compile this application with rebar:
 
 ```sh
-$ ./rebar compile
+$ rebar compile
 ```
 
 A new directory, "ebin/" will now exist and in it you will find the .beam files
@@ -39,7 +40,7 @@ OTP application specification using the template in src/myapp.app.src.
 To cleanup the directory after compiling simply do:
 
 ```sh
-$ ./rebar clean
+$ rebar clean
 ```
 
 === Testing ===
@@ -69,7 +70,7 @@ simple_test() ->
 By wrapping the test code with that ifdef directive, we can be sure our test code won't be shipped as part of the compiled code in ebin. Let's run the unit test now:
 
 ```sh
-$ ./rebar compile eunit
+$ rebar compile eunit
 ```
 
 You should see output something like:
