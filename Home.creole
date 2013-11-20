@@ -25,4 +25,4 @@ You can see a demonstration of converting an existing app to rebar [[here|http:/
 * [[Deprecations|Deprecations]]
 
 There is a [[mailing list|http://lists.basho.com/pipermail/rebar_lists.basho.com]] for rebar
-and Dizzy blogs (occasionally) on Rebar, [[here|http://dizzyd.com/blog/]].
+and Dizzy blogs (occasionally) on Rebar, [[here|http://dizzyd.com/]].
