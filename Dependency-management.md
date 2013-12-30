@@ -3,6 +3,8 @@ Rebar can  *fetch* and *build* projects from external sources.
 It is assumed that these dependencies are available in source form and adhere to rebar conventions,  
 i.e. are rebar source projects.
 
+If a project's dependencies are rebar projects themselves and have their own list of dependencies, rebar fetches and builds these transitive dependencies recursively.
+
 # Defining dependencies
 
 Dependencies are defined in `rebar.config` by the tuple `{deps, [Dependency1, Dependency2, ...]}` which   
