@@ -1,4 +1,4 @@
-Rebar is a feature rich Erlang *build tool* that makes it easy to compile and test Erlang applications, port drivers/executables and releases.
+Rebar is a feature rich Erlang **build tool** that makes it easy to compile and test Erlang applications, port drivers/executables and releases.
 
 ## Why should I use it?
 
