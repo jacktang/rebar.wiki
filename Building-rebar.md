@@ -1,20 +1,19 @@
-== Building ==
-
-=== Dependencies ===
+## Dependencies
 
 To build rebar you will need a working installation of [[Erlang R13B03|http://www.erlang.org/download.html]] (or later).
 
 Should you want to clone the [[rebar repository|http://github.com/rebar/rebar/]], you will also
-require [[git|http://git-scm.com/]].
+need [[git|http://git-scm.com/]].
 
-=== Downloading ===
+## Downloading
 
 Clone the git repository:
+
 ```sh
 $ git clone git://github.com/rebar/rebar.git
 ```
 
-=== Building rebar ===
+## Building
 
 ```sh
 $ cd rebar/
@@ -28,5 +27,5 @@ your current working directory. Place this script anywhere in your path
 and you can use rebar to build OTP-compliant apps.
 ```
 
-As the console listing indicates, you now have a rebar
-[[escript|http://www.erlang.org/doc/man/escript.html]].  
+As the console listing indicates, you now have a `rebar`
+[[escript|http://www.erlang.org/doc/man/escript.html]].
