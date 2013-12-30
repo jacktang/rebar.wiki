@@ -1,38 +1,36 @@
-== Commands ==
-
 Rebar provides support for the most commonly encountered development
-activities, include:
+activities, including:
 * Compilation
-* Unit testing and coverage analysis
+* Unit testing and code coverage analysis
 * Documentation generation
 * Dependency management
 
 In addition, it allows for OTP embedded system generation, taking advantage of the
 template processing afforded by rebar and the [[reltool|http://erlang.org/doc/man/reltool.html]] application.
 
-The most common commands are:
+=== The most commonly used commands ===
 
 |=Command |=Description
-|compile  |Compile all the available source in the project.
+|compile  |Compile all the available source files in the project.
 |eunit    |Perform unit testing using the [[EUnit|http://www.erlang.org/doc/apps/eunit/index.html]] application
 |doc      |Generate documentation using the [[EDoc|http://www.erlang.org/doc/apps/edoc/index.html]] application
-|clean    |Remove any generated artifacts from compilation, unit testing, etc.
+|clean    |Remove any generated artefacts from compilation, unit testing, etc.
 
-Less commonly used commands (in alphabetical order):
+=== Less commonly used commands (in alphabetical order) ===
 
 |=Command         |=Description
-|check-deps       |Check and display to fetched dependencies specified in rebar.config
+|check-deps       |Check and display to be fetched dependencies specified in rebar.config
 |create           |Create a prototypical project (described by the supplied template)
 |create-app       |Create a prototypical OTP application (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simpleapp.template]])
-|create-node      |Create a prototypical OTP embedded system (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]])
+|create-node      |Create a prototypical OTP [[embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]] (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]])
 |ct               |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites
-|delete-deps      |Delete the downloaded source for dependencies specified in rebar.config
+|delete-deps      |Delete the downloaded source files for dependencies specified in rebar.config
 |escriptize       |Create stand-alone [[escript|http://www.erlang.org/doc/man/escript.html]] executable using .beam-files in {{{ebin}}} directory
 |generate         |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system
 |generate-upgrade |Build an [[upgrade|Upgrades]] package
-|get-deps         |Retrieve the source for dependencies specified in the rebar.config
+|get-deps         |Retrieve the source files for dependencies specified in the rebar.config
 |list-deps        |List the details of the dependencies specified in the rebar.config
-|update-deps      |Update the retrieved source for dependencies specified in the rebar.config
+|update-deps      |Update the retrieved source files for dependencies specified in the rebar.config
 |xref             |Use the [[xref|http://www.erlang.org/doc/man/xref.html]] application to analyze dependencies
 
 
@@ -64,7 +62,7 @@ listed, below.
 |compile     |{{{mib_first_files}}}    |The list of mib files that should be compiled ahead of any other (for example, RFC mibs which are referenced in a mib file's IMPORTS section)
 |compile     |{{{src_dirs}}}           |List of directories containing Erlang source files
 |compile     |{{{erlydtl_opts}}}       |See [[ErlyDTL|https://github.com/evanmiller/erlydtl]] for details on the supported options
-|clean       |{{{clean_files}}}        |List of files to delete; this is in addition to the files deleted by the {{{clean}}} command for a specific module
+|clean       |{{{clean_files}}}        |List of the files to delete; this is in addition to the files deleted by the {{{clean}}} command for a specific module
 |doc         |{{{edoc_opts}}}          |The options supported by the {{{edoc}}} module, as described [[here|http://www.erlang.org/doc/man/edoc.html]]
 |escriptize  |{{{escript_name}}}       |The output filename for the escript (may include directories)
 |escriptize  |{{{escript_incl_apps}}}  |A list of other applications to include in the escript archive
@@ -75,7 +73,7 @@ listed, below.
 |eunit       |{{{cover_enabled}}}      |Enable coverage analysis of Erlang programs
 |eunit       |{{{eunit_compile_opts}}} |Same options as {{{erl_opts}}} to be used for eunit specific compile settings in addition to {{{erl_opts}}}
 |eunit       |{{{eunit_first_files}}}    |The list of EUnit Erlang source files that should be compiled ahead of any other (for example, **behavior** modules)
-|get-deps, delete-deps |{{{deps_dir}}} |Specify alternative directory for storing deps
+|get-deps, delete-deps |{{{deps_dir}}} |Specify alternative directory to store downloaded dependencies
 |get-deps, delete-deps |{{{deps}}}     |List of dependencies
 |generate    |{{{target_dir}}}         |Target directory
 |generate    |{{{overlay_vars}}}       |Overlay variables file
