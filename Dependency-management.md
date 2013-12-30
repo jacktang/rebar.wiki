@@ -30,6 +30,6 @@ In `rebar.config`:
     {nano_trace, ".*", {git, "https://github.com/sheyll/nano_trace.git", {branch, "feature/rebar-migration"}}},
     {mochiweb, "2.3.2", {git, "https://github.com/mochi/mochiweb.git", {tag, "v2.3.2"}}}
     % Or specify a revision to refer a particular commit, useful if the project has only the master branch
-    % {mochiweb, "2.3.2", {git, "https://github.com/mochi/mochiweb.git", 15bc558d8222b011e2588efbd86c01d68ad73e60}
+    % {mochiweb, "2.3.2", {git, "https://github.com/mochi/mochiweb.git", "15bc558d8222b011e2588efbd86c01d68ad73e60"}
    ]}.
 ```
