@@ -1,0 +1,34 @@
+Rebar is a feature rich Erlang *build tool* that makes it easy to compile and test Erlang applications, port drivers/executables and releases.
+
+## Why should I use it?
+
+ * Being a self-contained Erlang script (escript), rebar makes it easy to distribute or even
+embed it directly into a project
+ * Where possible, rebar uses standard Erlang/OTP conventions for project structures, thus minimizing the amount of the build configuration work necessary
+ * Rebar provides versatile [[dependency management|Dependency management]], enabling application writers
+to easily re-use common libraries from a variety of locations (git, hg, etc).
+
+## Documentation
+
+* [[Getting Started]]
+* [[Rebar and OTP Conventions|Rebar-and-OTP-conventions]]
+* [[Rebar Commands]]
+* [[Dependency management]]
+* [[Dynamic configuration]]
+* [[Template Support]]
+* [[Release Handling]]
+* [[Upgrades]]
+
+## Screencasts
+
+ * Dave Smith demonstrates [[conversion of an existing application|http://vimeo.com/8311407]] to a rebar project
+
+## Getting Help
+
+Please turn to the project's [[mailing list|http://lists.basho.com/pipermail/rebar_lists.basho.com]]
+
+## Building/Extending rebar
+
+* [[Building rebar from sources|Building Rebar]]
+* [[Extensions|Extending-rebar]]
+* [[Deprecations]]
