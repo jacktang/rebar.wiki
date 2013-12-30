@@ -19,9 +19,10 @@ to easily re-use common libraries from a variety of locations (git, hg, etc).
 * [[Release Handling]]
 * [[Upgrades]]
 
-### Screencasts
+### Presentations
 
  * Dave Smith demonstrates [[conversion of an existing application|http://vimeo.com/8311407]] to a rebar project
+ * [[Applied rebar (Common Patterns for Usage)|http://www.erlang-factory.com/conference/ErlangUserConference2012/speakers/DizzySmith]] by Dave Smith
 
 ### Getting Help
 
