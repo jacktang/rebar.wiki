@@ -5,7 +5,7 @@ activities, including:
 * Documentation generation
 * Dependency management
 
-In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/design_principles/release_structure.html] generation, taking advantage of the template processing afforded by rebar and the [[reltool|http://erlang.org/doc/man/reltool.html]] application.
+In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]] generation, taking advantage of the template processing afforded by rebar and the [[reltool|http://erlang.org/doc/man/reltool.html]] application.
 
 === The most commonly used commands ===
 
