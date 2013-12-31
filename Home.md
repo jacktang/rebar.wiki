@@ -26,7 +26,7 @@ to easily re-use common libraries from a variety of locations (git, hg, etc).
 
 ### Getting Help
 
-Please feel free turn to the project's [[mailing list|http://lists.basho.com/pipermail/rebar_lists.basho.com]] or ask questions on #rebar IRC channel at [[irc.freenode.net|http://freenode.net]].
+Feel free turn to the project's [[mailing list|http://lists.basho.com/pipermail/rebar_lists.basho.com]] or ask questions on #rebar IRC channel at [[irc.freenode.net|http://freenode.net]].
 
 ### Extending rebar
 
