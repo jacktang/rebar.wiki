@@ -2,11 +2,11 @@ Rebar is a feature rich Erlang **build tool** that makes it easy to compile and 
 
 ### Why should I use it?
 
- * Being a self-contained Erlang script (escript), rebar makes it easy to distribute or even
-embed it directly into a project
  * Where possible, rebar uses standard Erlang/OTP conventions for project structures, thus minimizing the amount of the build configuration work necessary
  * Rebar provides versatile [[dependency management|Dependency management]], enabling application writers
-to easily re-use common libraries from a variety of locations (git, hg, etc).
+to easily re-use common libraries from a variety of locations (git, hg, etc)
+ * Being a self-contained Erlang script (escript), rebar makes it easy to distribute or even
+embed it directly into a project.
 
 ### Documentation
 
