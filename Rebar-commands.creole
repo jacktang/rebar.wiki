@@ -21,11 +21,11 @@ In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/desig
 |check-deps       |Check and display to be fetched dependencies specified in rebar.config
 |create           |Create a prototypical project (described by the supplied template)
 |create-app       |Create a prototypical OTP application (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simpleapp.template]])
-|create-node      |Create a prototypical OTP [[embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]] (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]])
+|create-node      |Create a set of files (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]]) that can be used by the {{{generate}}} command below to build an OTP [[embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]]
 |ct               |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites
 |delete-deps      |Delete the downloaded source files for dependencies specified in rebar.config
 |escriptize       |Create stand-alone [[escript|http://www.erlang.org/doc/man/escript.html]] executable using .beam-files in {{{ebin}}} directory
-|generate         |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system
+|generate         |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system. See [[Release Handling]] page for details
 |generate-upgrade |Build an [[upgrade|Upgrades]] package
 |get-deps         |Retrieve the source files for dependencies specified in the rebar.config
 |list-deps        |List the details of the dependencies specified in the rebar.config
