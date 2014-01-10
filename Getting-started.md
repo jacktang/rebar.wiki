@@ -16,14 +16,18 @@ $ wget https://raw.github.com/wiki/rebar/rebar/rebar && chmod u+x rebar
 $ mv rebar <some-dir-on-PATH>
 ```
 
-**Note:** You can get a list of [[commands|Rebar Commands]] supported by your rebar installation by running `rebar -c` and read detailed help for a command by running `rebar help <rebar-command>` shell command:
+Run `rebar -c` command, you should see the list of [[commands|Rebar Commands]] supported by your rebar installation:
 
 ```sh
 $ rebar -c
 clean    Clean
 compile  Compile sources
 ...
+```
 
+A detailed description of a command can be obtained by running `rebar help <rebar-command>` shell command:
+
+```sh
 $ rebar help clean
 ==> help clean
 === rebar_cleaner:clean ===
@@ -53,7 +57,7 @@ Compile the application with:
 $ rebar compile
 ```
 
-A new directory `ebin` should now exist and you should find in it the `.beam` files
+A new directory `ebin` should now exist and contain the `.beam` files
 corresponding to the Erlang source files in the `src` directory.
 In addition, note the presence of the `ebin/myapp.app` file. Rebar has dynamically generated a proper OTP application specification using the `src/myapp.app.src` file as a template by adding information about all compiled Erlang modules of the application into the `myapp.app` file's `modules` section.
 
@@ -106,7 +110,7 @@ Compiled src/myapp_app.erl
   Test passed
 ```
 
-You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` phase which compiled all source code with debug information included and put the generated `.beam` files into separate directory `.eunit` in order not to clobber the `ebin` one.
+You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` command which compiled all source code with debug information included and put the generated `.beam` files into separate directory `.eunit` in order not to clobber the `ebin` one.
 
 
 ### Checking code coverage statistics
