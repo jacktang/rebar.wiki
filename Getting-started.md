@@ -35,7 +35,7 @@ Delete list of files.
 ...
 ```
 
-### Create our first rebar project
+### Creating our first rebar project
 
 Now we can use rebar's template system to create the skeleton of our application:
 
