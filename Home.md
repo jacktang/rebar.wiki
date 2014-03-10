@@ -16,7 +16,7 @@ embed it directly into a project.
 * [[Dependency management]]
 * [[Dynamic configuration]]
 * [[Template Support]]
-* [[Built-in-templates]]
+* [[Built-in templates|Built-in-templates]]
 * [[Release Handling]]
 * [[Upgrades]]
 
