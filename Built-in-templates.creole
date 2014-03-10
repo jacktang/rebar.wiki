@@ -1,0 +1,17 @@
+As documented in [[Rebar Commands]], there are a couple {{{rebar create}}} aliases:
+
+|=Command                |=Alias for
+|{{{rebar create-app}}}  | {{{rebar create template=simpleapp}}}
+|{{{rebar create-lib}}}  | {{{rebar create template=simplelib}}}
+|{{{rebar create-node}}} | {{{rebar create template=simplenode}}}
+
+These are the built-in templates:
+|=Template  |=Variables
+|simplesrv  | srvid
+|simplenode | nodeid
+|simplemod  | modid
+|simplelib  | libid
+|simplefsm  | fsmid
+|simpleapp  | appid
+|ctsuite    | testmod
+|basicnif   | module
