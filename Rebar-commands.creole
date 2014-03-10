@@ -21,6 +21,7 @@ In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/desig
 |check-deps       |Check and display to be fetched dependencies specified in rebar.config
 |create           |Create a prototypical project (described by the supplied template)
 |create-app       |Create a prototypical OTP application (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simpleapp.template]])
+|create-lib       |Create a prototypical OTP library (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplelib.template]])
 |create-node      |Create a set of files (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]]) that can be used by the {{{generate}}} command below to build an OTP [[embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]]
 |ct               |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites
 |delete-deps      |Delete the downloaded source files for dependencies specified in rebar.config
