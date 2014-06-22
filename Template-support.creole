@@ -1,6 +1,0 @@
-== Can I create my own templates?
- ==
-Yes - just drop them in {{{~/.rebar/templates}}}. To use them:
-```sh
-$ rebar create template=mytemplate
-```
