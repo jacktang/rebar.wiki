@@ -1,9 +1,9 @@
-Rebar provides support for the most commonly encountered development
-activities, including:
+Rebar provides support for the most commonly encountered development activities, including:
+
+* Dependency management
 * Compilation
 * Unit testing and code coverage analysis
 * Documentation generation
-* Dependency management
 
 In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]] generation, taking advantage of the template processing afforded by rebar and the [[reltool|http://erlang.org/doc/man/reltool.html]] application.
 
@@ -24,13 +24,13 @@ In addition, it allows for [[OTP embedded system|http://www.erlang.org/doc/desig
 |create-lib       |Create a prototypical OTP library (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplelib.template]])
 |create-node      |Create a set of files (described by the [[template|https://github.com/rebar/rebar/raw/master/priv/templates/simplenode.reltool.config]]) that can be used by the {{{generate}}} command below to build an OTP [[embedded system|http://www.erlang.org/doc/design_principles/release_structure.html]]
 |ct               |Run [[common_test|http://erlang.org/doc/man/common_test.html]] suites
-|delete-deps      |Delete the downloaded source files for dependencies specified in rebar.config
-|escriptize       |Create stand-alone [[escript|http://www.erlang.org/doc/man/escript.html]] executable using .beam-files in {{{ebin}}} directory
+|delete-deps      |Delete downloaded source files of the dependencies specified in the rebar.config
+|escriptize       |Create stand-alone [[escript|http://www.erlang.org/doc/man/escript.html]] executable using .beam-files in the {{{ebin}}} directory
 |generate         |Use the [[reltool|http://www.erlang.org/doc/apps/reltool/index.html]] application to construct an embedded system. See [[Release Handling]] page for details
 |generate-upgrade |Build an [[upgrade|Upgrades]] package
-|get-deps         |Retrieve the source files for dependencies specified in the rebar.config
+|get-deps         |Retrieve source files of the dependencies specified in the rebar.config
 |list-deps        |List the details of the dependencies specified in the rebar.config
-|update-deps      |Update the retrieved source files for dependencies specified in the rebar.config
+|update-deps      |Update the retrieved source files of the dependencies specified in the rebar.config
 |xref             |Use the [[xref|http://www.erlang.org/doc/man/xref.html]] application to analyze dependencies
 
 
