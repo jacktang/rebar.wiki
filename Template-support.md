@@ -1,4 +1,4 @@
-As mentions on the [[Rebar commands]] page, rebar provides possibility to use so called templates to speedup creation of typical modules, applications, tests, etc.
+As mentioned on the [[Rebar commands]] page, rebar provides possibility to use so called templates to speedup creation of typical modules, applications, tests, etc.
 
 For example, you can run the following command to create a module implementing the `gen_server` OTP behaviour by running the following command:
 
