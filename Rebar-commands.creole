@@ -53,7 +53,7 @@ Rebar is capable of compiling a number of different source files via the "compil
 
 === Options ===
 
-Options for the various commands are given in the {{{rebar.config}}} configuration file. They are
+Options for the various commands are specified in the {{{rebar.config}}} configuration file. They are
 listed, below.
 
 |=Command    |=Options                 |= Description
@@ -80,3 +80,5 @@ listed, below.
 |xref        |{{{xref_warnings}}}      |Enable xref warnings
 |xref        |{{{xref_checks}}}        |The options supported by the {{{xref}}} module {{{analyze/2}}} functions, as described [[here|http://www.erlang.org/doc/man/xref.html#analyze-2]]
 |xref        |{{{xref_queries}}}       |Custom xref queries (xref manual has details) specified as {{{{xref_queries, [{query_string(), expected_query_result()},...]}}}}
+
+You can find examples of the options usage by checking the [[sample rebar.config|https://github.com/rebar/rebar/blob/master/rebar.config.sample]] file.
