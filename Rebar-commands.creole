@@ -81,4 +81,4 @@ listed, below.
 |xref        |{{{xref_checks}}}        |The options supported by the {{{xref}}} module {{{analyze/2}}} functions, as described [[here|http://www.erlang.org/doc/man/xref.html#analyze-2]]
 |xref        |{{{xref_queries}}}       |Custom xref queries (xref manual has details) specified as {{{{xref_queries, [{query_string(), expected_query_result()},...]}}}}
 
-You can also see example of use rebar.config option in [[rebar.config.sample|https://github.com/rebar/rebar/blob/master/rebar.config.sample]]. In addition, running {{{rebar help}}} display general help and {{{rebar help eunit xref}}} prints command specific help.
+You can also see example use of rebar.config options in [[rebar.config.sample|https://github.com/rebar/rebar/blob/master/rebar.config.sample]]. In addition, running {{{rebar help}}} display general help and {{{rebar help eunit xref}}} prints command specific help.
