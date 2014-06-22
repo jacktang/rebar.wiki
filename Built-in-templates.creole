@@ -5,13 +5,13 @@ As documented in [[Rebar Commands]], there are a couple {{{rebar create}}} alias
 |{{{rebar create-lib}}}  | {{{rebar create template=simplelib}}}
 |{{{rebar create-node}}} | {{{rebar create template=simplenode}}}
 
-These are the built-in templates:
-|=Template  |=Variables
-|simplesrv  | srvid
-|simplenode | nodeid
-|simplemod  | modid
-|simplelib  | libid
-|simplefsm  | fsmid
-|simpleapp  | appid
-|ctsuite    | testmod
-|basicnif   | module
+In addition to the commands above, rebar provides the following built-in templates:
+|=Template  |=Variables|=Example
+|simplesrv  | srvid| {{{rebar create template=simplesrv srvid=example}}}
+|simplenode | nodeid| {{{rebar create template=simplenode nodeid=example}}}
+|simplemod  | modid| {{{rebar create template=simplemod modid=example}}}
+|simplelib  | libid| {{{rebar create template=simplelib libid=example}}}
+|simplefsm  | fsmid| {{{rebar create template=simplefsm fsmid=example}}}
+|simpleapp  | appid| {{{rebar create template=simpleapp appid=example}}}
+|ctsuite    | testmod| {{{rebar create template=ctsuite testmod=example}}}
+|basicnif   | module| {{{rebar create template=basicnif module=example}}}
