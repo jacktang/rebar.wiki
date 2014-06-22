@@ -28,4 +28,4 @@ and you can use rebar to build OTP-compliant apps.
 ```
 
 As the console listing indicates, you now have a `rebar`
-[[escript|http://www.erlang.org/doc/man/escript.html]].
+[[escript|http://www.erlang.org/doc/man/escript.html]] which you can place into your project's directory or to a directory from the system's executable files search path.
