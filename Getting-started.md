@@ -37,7 +37,7 @@ Delete list of files.
 
 ### Creating our first rebar project
 
-Now we can use rebar's template system to create the skeleton of our application:
+Now we can use rebar's [[template system|Template-support]] to create the skeleton of our application:
 
 ```sh
 $ rebar create-app appid=myapp
