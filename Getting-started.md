@@ -43,7 +43,7 @@ Now we can use rebar's [[template system|Template-support]] to create the skelet
 $ rebar create-app appid=myapp
 ```
 
-The result of this command would be a single sub-directory `src` which should contain three files:
+The result of this command would be a single sub-directory `src/` which should contain three files:
 
 * `myapp.app.src` - The OTP application specification
 * `myapp_app.erl` - An implementation of the OTP Application behaviour
@@ -57,8 +57,8 @@ Compile the application with:
 $ rebar compile
 ```
 
-A new directory `ebin` should now exist and contain the `.beam` files
-corresponding to the Erlang source files in the `src` directory.
+A new directory `ebin/` should now exist and contain the `.beam` files
+corresponding to the Erlang source files in the `src/` directory.
 In addition, note the presence of the `ebin/myapp.app` file. Rebar has dynamically generated a proper OTP application specification using the `src/myapp.app.src` file as a template by adding information about all compiled Erlang modules of the application into the `myapp.app` file's `modules` section.
 
 To cleanup the project after a compilation run simply do:
@@ -92,7 +92,7 @@ simple_test() ->
 -endif.
 ```
 
-By wrapping the test code with that `ifdef` directive, we can be sure that our test code won't be shipped as a part of the compiled production code in the `ebin` folder.
+By wrapping the test code with that `ifdef` directive, we can be sure that our test code won't be shipped as a part of the compiled production code in the `ebin/` folder.
 
 Let's run the unit test now:
 
@@ -110,7 +110,7 @@ Compiled src/myapp_app.erl
   Test passed
 ```
 
-You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` command which compiled all source code with debug information included and put the generated `.beam` files into a separate directory, `.eunit`, in order not to clobber the `ebin` one.
+You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` command which compiled all source code with debug information included and put the generated `.beam` files into a separate directory, `.eunit/`, in order not to clobber the `ebin/` one.
 
 
 ### Checking code coverage statistics
