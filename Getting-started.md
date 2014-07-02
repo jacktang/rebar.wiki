@@ -110,12 +110,12 @@ Compiled src/myapp_app.erl
   Test passed
 ```
 
-You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` command which compiled all source code with debug information included and put the generated `.beam` files into separate directory `.eunit` in order not to clobber the `ebin` one.
+You may have noticed that Rebar compiled `myapp_app.erl` file twice. First compilation was done by the handler of the `compile` command. The second one was done by the handler of the `eunit` command which compiled all source code with debug information included and put the generated `.beam` files into a separate directory, `.eunit`, in order not to clobber the `ebin` one.
 
 
 ### Checking code coverage statistics
 
-If we want to check how our unit tests fare on the code coverage font, we can easily find that out by adding the following line to the project's `rebar.config` file:
+If we want to check how our unit tests fare on the code coverage front, we can easily find out by adding the following line to the project's `rebar.config` file:
 
 ```erlang
 {cover_enabled, true}.
