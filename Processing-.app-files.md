@@ -6,7 +6,7 @@ Rebar processes the project's .app.src (or .app.src.script) file into an .app fi
 
 - **the application version**
 
-  The version is processed as specified in [[Processing versions in configuration files *]]
+  The version is processed as specified in [[Processing versions in configuration files]]
 
 - **replace configuration with external data (app_vars_file)**
 
