@@ -34,3 +34,8 @@ Feel free to turn to the project's [[mailing list|http://lists.basho.com/piperma
 * [[Building rebar from sources|Building Rebar]]
 * [[Extensions|Extending-rebar]]
 * [[Deprecations]]
+
+### How rebar processes files
+* [[Processing .app files]]
+* [[Processing reltool.config]]
+* [[Processing versions in configuration files]]
