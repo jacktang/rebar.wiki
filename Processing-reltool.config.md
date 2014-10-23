@@ -2,7 +2,7 @@ Rebar processes the project's reltool.config, filling in important pieces of inf
 
 - **the version** {sys, ...}
 
-  The version is processed as specified in [[Processing versions in configuration files *]]
+  The version is processed as specified in [[Processing versions in configuration files]]
 
 - **overlay_vars**
 
