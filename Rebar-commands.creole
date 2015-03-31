@@ -50,6 +50,7 @@ Rebar is capable of compiling a number of different source files via the "compil
 |src/*.lfe       |ebin/*.beam      |LFE source files (requires LFE to be installed)
 |src/*.peg       |ebin/*.beam      |Neotoma PEG grammars (requires Neotoma to be installed)
 |src/*.proto     |ebin/*_pb.beam, include/*_pb.hrl |Protocol Buffers specifications (requires protobuffs to be installed)
+|dia/*.dia       |src/*.erl, include/*.hrl         | Diameter .erl files, Diameter .hrl headers
 
 === Options ===
 
