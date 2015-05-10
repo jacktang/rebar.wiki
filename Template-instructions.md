@@ -1,8 +1,21 @@
-Rebar template file include two parts: (1) variables definition (2) actions based on instructions.
+```
+{variables, [{appid, "myapp"}]}.
 
-* `dir` instruction
-* `file` instruction
-* `template` instruction
-* `copy` instruction
-* `chmod` instruction
-* `symlink` instruction
+{template, "simpleapp.app.src", "src/{{appid}}.app.src"}.
+{template, "simpleapp_app.erl", "src/{{appid}}_app.erl"}.
+{template, "simpleapp_sup.erl", "src/{{appid}}_sup.erl"}.
+```
+
+Above is rebar built-in `simpleapp.template`, As it shows, the template file includes two parts:
+
+  1. Variables definition 
+  1. Actions based on instructions, and the actions are executed in the defined order.
+
+## Instructions
+
+###  `dir`
+### `file` 
+### `template` 
+### `copy` 
+### `chmod` 
+### `symlink` 
