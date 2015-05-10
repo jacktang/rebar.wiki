@@ -6,7 +6,7 @@
 {template, "simpleapp_sup.erl", "src/{{appid}}_sup.erl"}.
 ```
 
-Above is rebar built-in `simpleapp.template`, As it shows, the template file includes two parts:
+Above is rebar built-in [`simpleapp.template`](https://github.com/rebar/rebar/blob/master/priv/templates/simpleapp.template), As it shows, the template file includes two parts:
 
   1. Variables definition 
   1. Actions based on instructions, and the actions are executed in the defined order. Meanwhile, the pre-defined variables can be referenced in each action. 
