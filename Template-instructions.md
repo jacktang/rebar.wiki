@@ -18,4 +18,6 @@ Above is rebar built-in [`simpleapp.template`](https://github.com/rebar/rebar/bl
 ### `template` 
 ### `copy` 
 ### `chmod` 
-### `symlink` 
+### `symlink`
+### `if`
+### `case` 
