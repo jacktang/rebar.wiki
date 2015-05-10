@@ -9,7 +9,7 @@
 Above is rebar built-in `simpleapp.template`, As it shows, the template file includes two parts:
 
   1. Variables definition 
-  1. Actions based on instructions, and the actions are executed in the defined order.
+  1. Actions based on instructions, and the actions are executed in the defined order. Meanwhile, the pre-defined variables can be referenced in each action. 
 
 ## Instructions
 
